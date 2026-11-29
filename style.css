@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+    font-family: "Space Mono", sans-serif;
+}
+body {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: hsl(185, 41%, 84%);
+}
+main {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 30px;
+}
+.name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    color: hsl(183, 100%, 15%);
+    margin-top: 30px;
+}
+.name p {
+    letter-spacing: 8px;
+    text-align: center;
+    margin: 0;
+    font-weight: 700;
+    font-size: 24px;
+}
+.calc_main {
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    gap: 20px;
+    background-color: hsl(0, 100%, 100%);
+    border-radius: 15px;
+    min-height: 760px;
+}
+.numbers_tip {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+.bill {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.bill_area {
+    display: flex;
+    align-items: center;
+    background-color: hsl(189, 47%, 97%);
+    padding: 12px 16px;
+    border-radius: 7px;
+    width: 100%;
+    transition: 0.3s ease;
+}
+.bill_area input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    text-align: right;
+    color: hsl(183, 100%, 15%);
+}
+.bill_area:focus-within {
+    border: 2px solid hsl(183, 100%, 15%);
+}
+.bill_area img {
+   width: 10px;
+   height: 15px;
+}
+.tip_procent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.tip_procent p, .bill p, .num_people p {
+    color: hsl(186, 14%, 43%);
+    align-self: flex-start;
+}
+.procent {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    transition: 0.3s ease;
+}
+.procent button {
+    padding: 8px;
+    color: white;
+    background-color: hsl(183, 100%, 15%);
+    border: none;
+    border-radius: 5px;
+    font-size: 24px;
+    transition: 0.3s ease;
+}
+.procent button:focus {
+    background-color: hsl(172, 67%, 45%);
+    color: hsl(183, 100%, 15%);
+}
+.procent button:hover {
+    background-color: hsl(172, 67%, 45%);
+    color: hsl(183, 100%, 15%);
+}
+.procent input {
+    background-color: hsl(189, 47%, 97%);
+    color: hsl(183, 100%, 15%);
+    border-radius: 5px;
+    border: none;
+    text-align: right;
+    font-size: 24px;
+    padding: 10px;
+}
+.num_people {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.people_area {
+    display: flex;
+    align-items: center;
+    background-color: hsl(189, 47%, 97%);
+    padding: 12px 16px;
+    border-radius: 7px;
+    width: 100%;
+    transition: 0.3s ease;
+}
+.people_area input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    text-align: right;
+    color: hsl(183, 100%, 15%);
+}
+.people_area:focus-within {
+    border: 2px solid hsl(183, 100%, 15%);
+}
+.people_area img {
+   width: 10px;
+   height: 15px;
+}
+.total_tip {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(183, 100%, 15%);
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+}
+.cont_calc {
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+.total_tip button {
+    background-color: hsl(172, 67%, 45%);
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 24px;
+    border: none;
+    color: hsl(183, 100%, 15%);
+    transition: 0.3s ease;
+}
+.total_tip button:focus {
+    background-color: hsl(189, 47%, 97%);
+}
+.total_tip button:hover {
+    background-color: hsl(189, 47%, 97%);
+}
+.tip_amount, .total_cost {
+    display: flex;
+    justify-content: space-between;
+}
+.tip_amount span, .total_cost span {
+    color: hsl(172, 67%, 45%);
+    font-size: 24px;
+}
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.left p {
+    margin: 0;
+}
+.left p:nth-child(1) {
+    color: white;
+}
+.left p:nth-child(2) {
+    color: hsl(184, 14%, 56%);
+    font-size: 14px;
+}
+.error {
+    border: red 2px solid;
+}
+@media (min-width: 1440px) {
+    .procent {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    }
+    .calc_main {
+    flex-direction: row;
+    min-height: 500px;
+    width: 1170px;
+    }   
+    .numbers_tip {
+        width: 60%;
+    }
+    .total_tip {
+        width: 40%;
+        justify-content: space-between;
+    }
+}

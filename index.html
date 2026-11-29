@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>KirillDevX | Tip calculator app</title>
+</head>
+<body>
+  <main>
+    <div class="container">
+      <div class="name"><p>SPLI</p><p>TTER</p></div>
+      <div class="calc_main">
+        <div class="numbers_tip">
+          <div class="bill">
+            <p>Bill</p>
+            <div class="bill_area">
+              <img src="images/icon-dollar.svg" alt="Dollar">
+              <input 
+              type="number" 
+              class="number_area"
+              placeholder= "0.00"
+              >
+            </div>
+          </div>
+          <div class="tip_procent">
+            <p>Select Tip %</p>
+            <div class="procent">
+              <button>5%</button>
+              <button>10%</button>
+              <button>15%</button>
+              <button>25%</button>
+              <button>50%</button>
+              <input type="text" class="custom" placeholder="Custom">
+            </div>
+          </div>
+          <div class="num_people">
+            <p>Number of People</p>
+            <div class="people_area">
+              <span><img src="images/icon-person.svg" alt="Person"></span>
+              <input 
+              type="number" 
+              class="number_people_area"
+              placeholder= "0"
+              >
+            </div>
+          </div>
+        </div>
+        <div class="total_tip">
+          <div class="cont_calc">
+            <div class="tip_amount">
+              <div class="left">
+                <p>Tip Amount</p>
+                <p>/ person</p>
+              </div>
+              <span class="tip_all">$0.00</span>
+            </div>
+            <div class="total_cost">
+              <div class="left">
+                <p>Total</p>
+                <p>/ person</p>
+              </div>
+              <span class="pers_all">$0.00</span>
+            </div>
+          </div>
+          <button class="reset">RESET</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="button.js"></script>
+</body>
+</html>
